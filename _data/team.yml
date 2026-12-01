@@ -58,12 +58,16 @@ alumni:
     photo: xiomara-mendieta.png
     role: MSc Neuroscience and Neuropsychology
     affiliation: Universidad Rey Juan Carlos (URJC)
-  - name: Irem Koçak
+  - name: İrem Koçak
     type: intl
     years: '2026'
-    role: MSc Psychology
+    photo: irem-kocak.png
+    role: MSc Clinical Psychology and Neuroscience
     funding: Erasmus+ grant
-    affiliation: Türkiye
+    affiliation: University of Pavia, Italy
+    linkedin: https://www.linkedin.com/in/irem-kocak01
+    orcid: https://orcid.org/0009-0000-4521-2638
+    scholar: https://scholar.google.com/citations?user=t06elt0AAAAJ
   - name: Natalia López de la Cruz
     type: bsc
     years: 2025 – 2026
