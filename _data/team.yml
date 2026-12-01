@@ -154,12 +154,18 @@ alumni:
     affiliation: Universidad Carlos III de Madrid (UC3M)
     linkedin: https://www.linkedin.com/in/patricia-ruperez
     orcid: https://orcid.org/0009-0004-8158-5916
+    github: https://github.com/pruperez
+    now: Cochlear Implant Clinical Specialist, Advanced Bionics
   - name: Álvaro Mozas Robles
     type: msc
     years: '2024'
     photo: alvaro-mozas-robles.png
     role: MSc Advanced Therapies in Biomedicine
     affiliation: Universidad Francisco de Vitoria (UFV)
+    url: https://www.uantwerpen.be/en/research-groups/experimental-hematology/
+    linkedin: https://www.linkedin.com/in/alvaromozasrobles/
+    orcid: https://orcid.org/0009-0002-2561-9144
+    now: PhD student (MSCA SECRET Doctoral Network), University of Antwerp, Belgium
   - name: Beyzanur Demirkaya
     type: intl
     years: '2024'
