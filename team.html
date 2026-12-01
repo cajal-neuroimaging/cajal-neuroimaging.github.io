@@ -29,7 +29,7 @@ lede: A multidisciplinary team of engineers, psychologists, biologists and neuro
   <ul class="people">
     {% for p in site.data.team.members %}{% include person.html %}{% endfor %}
     <li class="person person--you">
-      <a class="person__avatar" href="{{ site.join_form }}" aria-hidden="true" tabindex="-1"><img src="{{ '/assets/img/logo.svg' | relative_url }}" alt=""></a>
+      <a class="person__avatar" href="{{ site.join_form }}" aria-hidden="true" tabindex="-1"><img src="{{ '/assets/img/logo.svg' | relative_url }}" alt=""><span class="person__you">YOU</span></a>
       <div>
         <p class="person__name"><a href="{{ site.join_form }}">This could be you!</a></p>
         <p class="person__role">TFG, TFM, PhD or postdoc<br><span class="person__years">Open applications</span></p>

@@ -548,7 +548,7 @@ p { margin: 0 0 1em; }
 .btn--join { background: var(--yellow); border-color: var(--yellow); color: var(--ink); font-weight: 600; }
 .btn--join:hover { background: var(--salmon); border-color: var(--salmon); color: var(--ink); }
 .people li.person--you .person__avatar { background: color-mix(in srgb, var(--turquoise) 22%, white) !important; text-decoration: none; }
-.person--you .person__avatar img { width: 72%; height: auto; object-fit: contain; filter: none !important; transition: transform .25s; }
+.person--you .person__avatar img { width: 58%; height: auto; object-fit: contain; filter: none !important; transition: transform .25s; }
 .person--you:hover .person__avatar img { transform: scale(1.06) rotate(-3deg); }
 .person--you .person__name a { color: var(--ink); text-decoration: none; }
 .person--you .person__now { color: var(--turquoise-ink); }
@@ -556,3 +556,6 @@ p { margin: 0 0 1em; }
 .person--you .person__cta .btn { padding: .4rem 1rem; font-size: .88rem; }
 .people .person.person--you { --cat: var(--turquoise); }
 .contact-join { margin-top: .7rem; display: inline-block; }
+
+.people li.person--you .person__avatar { display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: .15em; }
+.person--you .person__you { font-family: var(--font-display, inherit); font-weight: 800; font-size: clamp(1.1rem, 2.2vw, 1.6rem); letter-spacing: .08em; color: var(--ink, #12333A); line-height: 1; }
