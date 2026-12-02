@@ -8,4 +8,4 @@ Guiomar Niso ha recibido el Premio Ada Byron Joven a la Mujer Tecnóloga 2022, q
 
 ![Entrega del Premio Ada Byron 2022 en la Universidad de Deusto](/assets/img/news/2022-06-22-ada-byron-autoridades.jpg)
 
-[Entrevista en el periódico Bilbao (agosto 2022)](https://guiomar.github.io/assets/img/media/2022-08-01-bilbao-full.jpg) · [Noticia en Euskadi.eus](https://www.euskadi.eus/noticia/2022/las-investigadoras-lourdes-verdes-montenegro-y-julia-guiomar-reciben-premio-ada-byron-mujer-tecnologa-2022/web01-ejeduki/es) · [Premio Ada Byron](https://www.deusto.es/es/inicio/somos-deusto/facultades/ingenieria/eventos-y-premios/premio-ada-byron)
+[Premio Ada Byron](https://www.deusto.es/es/inicio/somos-deusto/facultades/ingenieria/eventos-y-premios/premio-ada-byron)
