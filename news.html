@@ -15,22 +15,12 @@ lede: Group news, conferences and talks, and press, TV and radio appearances.
 </div>
 <ul class="news-grid news-grid--list" id="feed">
   {% for post in site.posts %}
-  <li class="news-card{% if post.kind == 'talks' %} news-card--talks{% endif %}" data-type="{{ post.kind | default: 'news' }}" data-date="{{ post.date | date: '%Y-%m-%d' }}">
+  <li class="news-card{% if post.kind %} news-card--{{ post.kind }}{% endif %}" data-type="{{ post.kind | default: 'news' }}" data-date="{{ post.date | date: '%Y-%m-%d' }}">
     <a class="news-card__link" href="{{ post.url | relative_url }}">
       <div class="news-card__thumb">{% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}</div>
-      <p class="news-card__kind">{% if post.kind == 'talks' %}Conferences and talks{% else %}Group news{% endif %}</p>
+      <p class="news-card__kind">{% if post.kind == 'talks' %}Conferences and talks{% elsif post.kind == 'tv' %}TV: <strong>{{ post.outlet }}</strong>{% elsif post.kind == 'radio' %}Radio: <strong>{{ post.outlet }}</strong>{% elsif post.kind == 'press' %}Press: <strong>{{ post.outlet }}</strong>{% else %}Group news{% endif %}</p>
       <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{% if post.date_label %}{{ post.date_label }}{% else %}{{ post.date | date: "%-d %B %Y" }}{% endif %}</time>
       <h3>{{ post.title }}</h3>
-    </a>
-  </li>
-  {% endfor %}
-  {% for item in site.data.media %}
-  <li class="news-card news-card--{{ item.type }}" data-type="{{ item.type }}" data-date="{{ item.date }}">
-    <a class="news-card__link" href="{{ item.url | default: '#' }}">
-      <div class="news-card__thumb">{% if item.image %}<img src="{{ '/assets/img/media/' | append: item.image | relative_url }}" alt="" loading="lazy">{% endif %}</div>
-      <p class="news-card__kind">{% if item.type == 'tv' %}TV{% elsif item.type == 'radio' %}Radio{% else %}Press{% endif %}: <strong>{{ item.outlet }}</strong></p>
-      <time datetime="{{ item.date }}">{{ item.date | date: "%-d %B %Y" }}</time>
-      <h3>{{ item.title }}</h3>
     </a>
   </li>
   {% endfor %}

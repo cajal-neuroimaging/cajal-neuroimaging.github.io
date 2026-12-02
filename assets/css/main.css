@@ -559,3 +559,6 @@ p { margin: 0 0 1em; }
 
 .people li.person--you .person__avatar { display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: .15em; }
 .person--you .person__you { font-family: var(--font-display, inherit); font-weight: 800; font-size: clamp(1.1rem, 2.2vw, 1.6rem); letter-spacing: .08em; color: var(--ink, #12333A); line-height: 1; }
+
+.post__outlet { margin: .3rem 0 0; color: var(--muted, #4a6a70); }
+.post__more { margin-top: 1.6rem; }

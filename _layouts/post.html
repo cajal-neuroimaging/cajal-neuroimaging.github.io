@@ -4,7 +4,10 @@ layout: default
 <article class="post wrap">
   <p class="post__back"><a href="{{ '/news/' | relative_url }}">All news</a></p>
   <time class="post__date" datetime="{{ page.date | date: '%Y-%m-%d' }}">{% if page.date_label %}{{ page.date_label }}{% else %}{{ page.date | date: "%-d %B %Y" }}{% endif %}</time>
+  {% if page.outlet %}<p class="post__outlet">{% if page.kind == 'tv' %}TV{% elsif page.kind == 'radio' %}Radio{% else %}Press{% endif %}: <strong>{{ page.outlet }}</strong></p>{% endif %}
   <h1>{{ page.title }}</h1>
   {% if page.image %}<img class="post__image" src="{{ page.image | relative_url }}" alt="">{% endif %}
   <div class="post__body">{{ content }}</div>
+  {% if page.link %}{% assign l = page.link %}{% if l contains '://' %}{% else %}{% assign l = l | relative_url %}{% endif %}
+  <p class="post__more"><a class="btn btn--fill" href="{{ l }}">{% if page.kind == 'tv' %}Watch{% elsif page.kind == 'radio' %}Listen{% else %}Read the full story{% endif %} →</a></p>{% endif %}
 </article>
