@@ -9,5 +9,5 @@ layout: default
   {% if page.image %}<img class="post__image" src="{{ page.image | relative_url }}" alt="">{% endif %}
   <div class="post__body">{{ content }}</div>
   {% if page.link %}{% assign l = page.link %}{% if l contains '://' %}{% else %}{% assign l = l | relative_url %}{% endif %}
-  <p class="post__more"><a class="btn btn--fill" href="{{ l }}">{% if page.kind == 'tv' %}Watch{% elsif page.kind == 'radio' %}Listen{% else %}Read the full story{% endif %} →</a></p>{% endif %}
+  <p class="post__more"><a class="btn btn--fill btn--big" href="{{ l }}">{% if page.link_label %}{{ page.link_label }}{% elsif page.kind == 'tv' %}Ver el vídeo original{% elsif page.kind == 'radio' %}Escuchar el programa{% else %}Leer la noticia original{% endif %} →</a></p>{% endif %}
 </article>

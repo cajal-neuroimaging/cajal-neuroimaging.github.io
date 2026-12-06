@@ -562,3 +562,10 @@ p { margin: 0 0 1em; }
 
 .post__outlet { margin: .3rem 0 0; color: var(--muted, #4a6a70); }
 .post__more { margin-top: 1.6rem; }
+
+.post__more { margin-top: 2.2rem; text-align: center; }
+.btn--big { display: inline-block; font-size: 1.15rem; padding: 1rem 2.2rem; border-radius: 999px; }
+.post__body strong { color: var(--ink, #12333A); font-weight: 700; }
+.post__body a { color: var(--turquoise-ink, #006E75); text-decoration: underline; text-underline-offset: 2px; }
+.post__body img { max-width: 100%; border-radius: 12px; margin: 1rem 0; }
+.post__body h2 { font-size: 1.25rem; margin: 1.6rem 0 .4rem; }

@@ -5,6 +5,9 @@ outlet: "STEM Lab Bizkaia (podcast)"
 date: 2025-11-28
 image: "/assets/img/media/2025-11-28-stem-lab-bizkaia-podcast.jpg"
 link: "https://youtu.be/P5ZB8g6m-EI"
+link_label: "Ver el episodio"
 ---
 
-Entrevista a Guiomar Niso en el podcast STEM Lab Bizkaia sobre cómo estudiamos la actividad del cerebro humano y lo que aún nos queda por descubrir.
+El podcast **STEM Lab Bizkaia** entrevista a **Guiomar Niso** en el episodio **«El secreto mejor guardado del cerebro»**.
+
+En la conversación, Guiomar cuenta cómo una **ingeniera de Telecomunicación** acabó estudiando el cerebro, cómo se registran y analizan las **señales cerebrales** y qué preguntas sobre su funcionamiento siguen abiertas.
