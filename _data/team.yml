@@ -240,11 +240,14 @@ alumni:
     years: '2021'
     role: MSc Telecommunications Engineering
     affiliation: Universidad Politécnica de Madrid (UPM)
+    linkedin: https://www.linkedin.com/in/mariarubiocobos/
   - name: María González Gonzalvo
     type: msc
     years: '2018'
     role: MSc Biomedical Engineering
     affiliation: Universidad Politécnica de Madrid (UPM)
+    linkedin: https://www.linkedin.com/in/mar%C3%ADa-gonz%C3%A1lez-gonzalvo-8275b48a/
+    now: Grifols
   - name: Cristina Gil Ávila
     type: intl
     years: '2018'
