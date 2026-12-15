@@ -187,9 +187,11 @@ alumni:
   - name: Vittoria Acciai
     type: intl
     years: '2024'
+    photo: vittoria-acciai.png
     role: MSc Biomedical Research
     affiliation: NOVA Medical School, Lisbon, Portugal
-    linkedin: https://www.linkedin.com/in/vittoria-acciai-a58007287/
+    linkedin: https://www.linkedin.com/in/vittoria-acciai/
+    now: AstraZeneca
   - name: Paula Sierra Martínez
     type: intern
     years: '2024'
