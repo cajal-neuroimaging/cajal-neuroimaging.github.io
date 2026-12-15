@@ -248,8 +248,11 @@ alumni:
   - name: Cristina Gil Ávila
     type: intl
     years: '2018'
+    photo: cristina-gil-avila.png
     role: MSc Neuroengineering
     affiliation: Technical University of Munich, Germany
+    linkedin: https://www.linkedin.com/in/cristina-gil-avila/
+    now: Postdoc, Universidad Complutense de Madrid (UCM)
 
 # Key collaborators. Add photo: file.jpg (in assets/img/team/) when they send one.
 collaborators:
