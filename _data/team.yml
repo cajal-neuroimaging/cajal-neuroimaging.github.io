@@ -193,8 +193,11 @@ alumni:
   - name: Paula Sierra Martínez
     type: intern
     years: '2024'
+    photo: paula-sierra-martinez.png
     role: BSc Biology
     affiliation: Universidad Autónoma de Madrid (UAM)
+    linkedin: https://www.linkedin.com/in/paula-sierra-mart%C3%ADnez-44bb90319/
+    now: Fundación para la Investigación Biomédica, Hospital Universitario de La Princesa
   - name: Mercedes Martín del Campo
     type: intern
     years: '2024'
