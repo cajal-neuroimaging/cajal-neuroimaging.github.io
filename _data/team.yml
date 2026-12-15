@@ -223,6 +223,7 @@ alumni:
     years: '2024'
     role: BSc Psychology
     affiliation: Universidad Autónoma de Madrid (UAM)
+    linkedin: https://www.linkedin.com/in/rub%C3%A9n-cruz-acevedo-web3/
   - name: Fiona Ye Rojo Acero
     type: intern
     years: '2024'
@@ -232,6 +233,7 @@ alumni:
   - name: René Andrade Rey
     type: intern
     years: '2024'
+    photo: rene-andrade-rey.png
     role: BSc Medicine
     affiliation: Universidad de Alcalá (UAH)
     orcid: https://orcid.org/0000-0001-5627-579X
