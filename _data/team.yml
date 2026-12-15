@@ -224,8 +224,10 @@ alumni:
   - name: Oriol Niso Galán
     type: bsc
     years: '2024'
+    photo: oriol-niso-galan.png
     role: BSc Telecommunications Engineering
     affiliation: Universidad Autónoma de Madrid (UAM)
+    linkedin: https://www.linkedin.com/in/daniel-oriol-niso-galan/
   - name: Rubén Cruz Acevedo
     type: intern
     years: '2024'
