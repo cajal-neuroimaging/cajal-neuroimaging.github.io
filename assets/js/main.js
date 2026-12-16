@@ -47,7 +47,8 @@ if (rhythms) {
     w = rhythms.clientWidth; h = rhythms.clientHeight;
     rhythms.width = w * dpr; rhythms.height = h * dpr;
     S = Math.min((h * .78) / BH, (w * .34) / BW);
-    ox = Math.max(w * .035, 10); oy = (h - BH * S) / 2;
+    const wr = document.querySelector('.hero .wrap') || document.querySelector('.wrap');
+    ox = wr ? Math.max(wr.getBoundingClientRect().left - rhythms.getBoundingClientRect().left + parseFloat(getComputedStyle(wr).paddingLeft), 10) : Math.max(w * .035, 10); oy = (h - BH * S) / 2;
     layer = document.createElement('canvas'); layer.width = Math.ceil(BW * S * dpr); layer.height = Math.ceil(BH * S * dpr);
     lctx = layer.getContext('2d');
   };
