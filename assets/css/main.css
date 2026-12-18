@@ -575,9 +575,9 @@ p { margin: 0 0 1em; }
 .head-inst a { flex-shrink:0; display:inline-block; line-height:0; transition:opacity .15s, transform .15s; }
 .head-inst a::after { content:none !important; }
 .head-inst a:hover { opacity:.8; transform:translateY(-1px); }
-.head-inst img { height:1.9rem; width:auto; max-width:none; object-fit:contain; mix-blend-mode:multiply; }
-.head-inst__csic { height:1.75rem !important; }
-@media (max-width: 1000px) { .head-inst img { height:1.5rem; } .head-inst__csic { height:1.4rem !important; } .head-inst { gap:.6rem; padding-left:.7rem; } }
+.head-inst img { height:1.45rem; width:auto; max-width:none; object-fit:contain; mix-blend-mode:multiply; }
+.head-inst__csic { height:1.35rem !important; }
+@media (max-width: 1000px) { .head-inst img { height:1.3rem; } .head-inst__csic { height:1.2rem !important; } .head-inst { gap:.6rem; padding-left:.7rem; } }
 @media (max-width: 760px) { .head-inst { margin-left:0; margin-right:auto; } }
 @media (max-width: 480px) { .head-inst { display:none; } }
 .site-nav a, .site-nav__join a { white-space:nowrap; }
@@ -585,7 +585,7 @@ p { margin: 0 0 1em; }
 
 .brand { flex-shrink:0; }
 /* collapse the menu earlier so the institution logos fit */
-@media (min-width: 761px) and (max-width: 980px) {
+@media (min-width: 761px) and (max-width: 1180px) {
   .nav-toggle { display: inline-block; font: inherit; background: none; border: 1px solid var(--line); border-radius: 6px; padding: .4rem .8rem; color: var(--ink); }
   .site-nav { display: none; position: absolute; left: 0; right: 0; top: 4.5rem; background: var(--surface); border-bottom: 1px solid var(--line); z-index: 5; }
   .site-nav.is-open { display: block; }
@@ -594,3 +594,5 @@ p { margin: 0 0 1em; }
   .site-head { position: relative; }
   .head-inst { margin-left: 0; margin-right: auto; }
 }
+
+.head-inst + .nav-toggle + .site-nav, .head-inst ~ .site-nav { padding-left: 2.5rem; }
