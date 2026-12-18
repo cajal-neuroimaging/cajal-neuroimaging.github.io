@@ -603,3 +603,11 @@ p { margin: 0 0 1em; }
 .head-inst__csic { height: 1.1rem !important; }
 @media (max-width: 1180px) { .wordmark { font-size: 1.2rem; } .brand .logo-mark { width: 3.2rem; } .head-inst img { height: 1.1rem; } .head-inst__csic { height: 1rem !important; } }
 @media (max-width: 400px) { .wordmark { font-size: 1rem; } .brand .logo-mark { width: 2.6rem; } }
+
+/* header lockup: two-line wordmark with institution line */
+.brand__text { display:flex; flex-direction:column; gap:.3rem; }
+.wordmark--stack { font-size:1.25rem; line-height:.98; }
+.brand__sub { font-family:"Plus Jakarta Sans", var(--display); font-weight:500; font-size:.56rem; letter-spacing:.14em; color:#4A6168; white-space:nowrap; }
+.brand .logo-mark { width:3.9rem; }
+@media (max-width: 1180px) { .wordmark--stack { font-size:1.15rem; } .brand .logo-mark { width:3.5rem; } }
+@media (max-width: 400px) { .wordmark--stack { font-size:1rem; } .brand__sub { font-size:.5rem; } .brand .logo-mark { width:2.9rem; } }
